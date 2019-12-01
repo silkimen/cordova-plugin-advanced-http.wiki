@@ -1,3 +1,8 @@
+### How do I setup SSL / TLS pinning?
+Q: How do I setup SSL / TLS pinning for my app with this plugin?
+
+A: Please read the documentation carefully [README.md#setServerTrustMode](https://github.com/silkimen/cordova-plugin-advanced-http#setservertrustmode). It's very important to have the certificates encoded correctly!
+
 ### My SSL cert pinning is not working on iOS
 Q: I'm trying to setup SSL cert pinning. It's working on Android, but failing on iOS "Cancelled". What's the problem?
 
