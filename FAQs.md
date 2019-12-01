@@ -25,3 +25,9 @@ A: No, this plugin doesn't respect CORS restrictions. Therefore, it's possible t
 Q: Can this plugin be used to load local files (cdvfile://localhost/bundle/www/file.js, file:///...)?
 
 A: No, this plugin is not meant to be used for local resources. It's supporting `http://` and `https://` protocols. Please use XMLHttpRequest or cordova file plugin instead.
+
+
+### Is this plugin part of the Ionic project?
+Q: Is this plugin part of the Ionic project? Are you an Ionic developer?
+
+A: This plugin is used by the Ionic community very extensively. Especially, because it supports circumventing CORS issues introduced by the WKWebView. And it's one of the [ionic-native community plugins](https://ionicframework.com/docs/native/http). But I am not an Ionic developer, I'm not working for Drifty Co.!
