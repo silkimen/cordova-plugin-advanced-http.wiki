@@ -3,6 +3,7 @@ Q: How do I setup SSL / TLS pinning for my app with this plugin?
 
 A: Please read the documentation carefully [README.md#setServerTrustMode](https://github.com/silkimen/cordova-plugin-advanced-http#setservertrustmode). It's very important to have the certificates encoded correctly!
 
+
 ### My SSL cert pinning is not working on iOS
 Q: I'm trying to setup SSL cert pinning. It's working on Android, but failing on iOS "Cancelled". What's the problem?
 
@@ -31,3 +32,9 @@ A: No, this plugin is not meant to be used for local resources. It's supporting 
 Q: Is this plugin part of the Ionic project? Are you an Ionic developer?
 
 A: This plugin is used by the Ionic community very extensively. Especially, because it supports circumventing CORS issues introduced by the WKWebView. And it's one of the [ionic-native community plugins](https://ionicframework.com/docs/native/http). But I am not an Ionic developer, I'm not working for Drifty Co.!
+
+
+### Sharing cookies with InAppBrowser / native cookie storage
+Q: How do I share my cookies with InAppBrowser / native cookie storage used by the web view?
+
+A: This plugin uses tough-cookie (see [README](https://github.com/silkimen/cordova-plugin-advanced-http#libraries)) for cookie management and stores them in the local storage. But actually it's possible to copy cookies, check out [#330](https://github.com/silkimen/cordova-plugin-advanced-http/issues/330) for details.
